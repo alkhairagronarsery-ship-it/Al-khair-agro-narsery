@@ -1,0 +1,6 @@
+{
+  "name": "Al Khair Agro Nursery",
+  "description": "Professional landing page for Al Khair Agro Nursery with product combo, order form, and an admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
